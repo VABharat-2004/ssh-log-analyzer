@@ -1,0 +1,12 @@
+Dec 10 09:00:01 server sshd[1001]: Accepted publickey for asha from 192.0.2.10 port 50122 ssh2
+Dec 10 09:14:20 server sshd[1002]: Failed password for asha from 192.0.2.10 port 50140 ssh2
+Dec 10 09:14:31 server sshd[1002]: Accepted password for asha from 192.0.2.10 port 50140 ssh2
+Dec 10 10:00:00 server sshd[1101]: Failed password for root from 203.0.113.5 port 40001 ssh2
+Dec 10 10:00:04 server sshd[1101]: message repeated 4 times: [ Failed password for root from 203.0.113.5 port 40001 ssh2]
+Dec 10 10:00:20 server sshd[1102]: Failed password for root from 203.0.113.5 port 40002 ssh2
+Dec 10 10:01:00 server sshd[1103]: Accepted password for root from 203.0.113.5 port 40003 ssh2
+Dec 10 11:30:00 server sshd[1201]: Failed password for invalid user admin from 198.51.100.7 port 41001 ssh2
+Dec 10 11:30:03 server sshd[1202]: Failed password for invalid user test from 198.51.100.7 port 41002 ssh2
+Dec 10 11:30:06 server sshd[1203]: Failed password for invalid user oracle from 198.51.100.7 port 41003 ssh2
+Dec 10 11:30:09 server sshd[1204]: Failed password for invalid user guest from 198.51.100.7 port 41004 ssh2
+Dec 10 12:00:00 server CRON[1300]: pam_unix(cron:session): session opened for user root
