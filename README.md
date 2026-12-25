@@ -1,6 +1,10 @@
 # SSH Log Analyzer
 
+[![Tests](https://github.com/VABharat-2004/ssh-log-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/VABharat-2004/ssh-log-analyzer/actions/workflows/tests.yml)
+
 A Python command-line tool that reads a Linux SSH login log and reports signs of an attack. It uses only the standard library.
+
+![Analyzer output: one high and two medium findings](images/output.svg)
 
 | Finding | Severity | Default rule |
 |---|---|---|
@@ -14,13 +18,6 @@ Tested with Python 3.13.
 
 ```
 python analyzer.py sample_auth.log
-```
-
-```
-Checked 14 login attempts, 3 finding(s)
-[HIGH] possible_compromise from 203.0.113.5: login succeeded after repeated failures: root
-[MEDIUM] username_guessing from 198.51.100.7: 4 different usernames within 10 minutes
-[MEDIUM] brute_force from 203.0.113.5: 6 failed logins within 10 minutes
 ```
 
 The sample log is made up and uses IP addresses reserved for documentation.
